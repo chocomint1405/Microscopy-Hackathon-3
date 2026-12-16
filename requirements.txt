@@ -4,3 +4,4 @@ scipy==1.16.3
 scikit-learn==1.8.0
 opencv-python==5.0.0.93
 threadpoolctl==3.6.0
+matplotlib>=3.10,<3.11
