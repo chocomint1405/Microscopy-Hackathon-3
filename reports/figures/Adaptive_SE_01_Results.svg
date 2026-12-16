@@ -1,0 +1,222 @@
+<?xml version="1.0" encoding="utf-8" standalone="no"?>
+<!DOCTYPE svg PUBLIC "-//W3C//DTD SVG 1.1//EN"
+  "http://www.w3.org/Graphics/SVG/1.1/DTD/svg11.dtd">
+<svg xmlns:xlink="http://www.w3.org/1999/xlink" width="1152pt" height="648pt" viewBox="0 0 1152 648" xmlns="http://www.w3.org/2000/svg" version="1.1">
+ <metadata>
+  <rdf:RDF xmlns:dc="http://purl.org/dc/elements/1.1/" xmlns:cc="http://creativecommons.org/ns#" xmlns:rdf="http://www.w3.org/1999/02/22-rdf-syntax-ns#">
+   <cc:Work>
+    <dc:type rdf:resource="http://purl.org/dc/dcmitype/StillImage"/>
+    <dc:date>2026-12-16T20:42:53.104639</dc:date>
+    <dc:format>image/svg+xml</dc:format>
+    <dc:creator>
+     <cc:Agent>
+      <dc:title>Matplotlib v3.10.8, https://matplotlib.org/</dc:title>
+     </cc:Agent>
+    </dc:creator>
+   </cc:Work>
+  </rdf:RDF>
+ </metadata>
+ <defs>
+  <style type="text/css">*{stroke-linejoin: round; stroke-linecap: butt}</style>
+ </defs>
+ <g id="figure_1">
+  <g id="patch_1">
+   <path d="M 0 648 
+L 1152 648 
+L 1152 0 
+L 0 0 
+z
+" style="fill: #ffffff"/>
+  </g>
+  <g id="axes_1">
+   <g id="patch_2">
+    <path d="M 41.76 23.04 
+L 46.08 23.04 
+Q 46.08 23.04 46.08 23.04 
+L 46.08 40.32 
+Q 46.08 40.32 46.08 40.32 
+L 41.76 40.32 
+Q 41.76 40.32 41.76 40.32 
+L 41.76 23.04 
+Q 41.76 23.04 41.76 23.04 
+z
+" clip-path="url(#p2a7873b0c5)" style="fill: #00786d"/>
+   </g>
+   <g id="patch_3">
+    <path d="M 43.2 373.464 
+L 1104.48 373.464 
+Q 1104.48 373.464 1104.48 373.464 
+L 1104.48 409.896 
+Q 1104.48 409.896 1104.48 409.896 
+L 43.2 409.896 
+Q 43.2 409.896 43.2 409.896 
+L 43.2 373.464 
+Q 43.2 373.464 43.2 373.464 
+z
+" clip-path="url(#p2a7873b0c5)" style="fill: #e3f4ee"/>
+   </g>
+   <g id="line2d_1">
+    <path d="M 42.48 108.72 
+L 1109.52 108.72 
+" clip-path="url(#p2a7873b0c5)" style="fill: none; stroke: #cddee1; stroke-width: 1.224; stroke-linecap: round"/>
+   </g>
+   <g id="line2d_2">
+    <path d="M 50.4 213.48 
+L 1097.28 213.48 
+" clip-path="url(#p2a7873b0c5)" style="fill: none; stroke: #cddee1; stroke-width: 1.08; stroke-linecap: round"/>
+   </g>
+   <g id="text_1">
+    <text style="font-size: 14.4px; font-family: 'DejaVu Sans', 'Bitstream Vera Sans', 'Computer Modern Sans Serif', 'Lucida Grande', 'Verdana', 'Geneva', 'Lucid', 'Arial', 'Helvetica', 'Avant Garde', sans-serif; text-anchor: start; fill: #00786d" x="56.88" y="34.63425" transform="rotate(-0 56.88 34.63425)">ADAPTIVE SE</text>
+   </g>
+   <g id="text_2">
+    <text style="font-size: 12.96px; font-family: 'DejaVu Sans', 'Bitstream Vera Sans', 'Computer Modern Sans Serif', 'Lucida Grande', 'Verdana', 'Geneva', 'Lucid', 'Arial', 'Helvetica', 'Avant Garde', sans-serif; text-anchor: end; fill: #405d70" x="1108.8" y="34.947225" transform="rotate(-0 1108.8 34.947225)">MicHack3    /    KẾT QUẢ TRÊN 20 SEED     01 / 05</text>
+   </g>
+   <g id="text_3">
+    <text style="font-size: 32.4px; font-family: 'DejaVu Sans', 'Bitstream Vera Sans', 'Computer Modern Sans Serif', 'Lucida Grande', 'Verdana', 'Geneva', 'Lucid', 'Arial', 'Helvetica', 'Avant Garde', sans-serif; text-anchor: start; fill: #122f41" x="40.32" y="82.418344" transform="rotate(-0 40.32 82.418344)">Một ảnh SE giúp giảm MAE từ 3,58 xuống 2,68 pp</text>
+   </g>
+   <g id="text_4">
+    <text style="font-size: 17.28px; font-family: 'DejaVu Sans', 'Bitstream Vera Sans', 'Computer Modern Sans Serif', 'Lucida Grande', 'Verdana', 'Geneva', 'Lucid', 'Arial', 'Helvetica', 'Avant Garde', sans-serif; text-anchor: start; fill: #122f41" x="42.48" y="148.68945" transform="rotate(-0 42.48 148.68945)">Ba mẫu HCCI, mỗi mẫu có bốn vùng. Mỗi lượt kiểm tra giữ riêng toàn bộ một mẫu và học trên hai mẫu còn lại.</text>
+   </g>
+   <g id="text_5">
+    <text style="font-size: 15.12px; font-family: 'DejaVu Sans', 'Bitstream Vera Sans', 'Computer Modern Sans Serif', 'Lucida Grande', 'Verdana', 'Geneva', 'Lucid', 'Arial', 'Helvetica', 'Avant Garde', sans-serif; text-anchor: start; fill: #405d70" x="50.4" y="197.501344" transform="rotate(-0 50.4 197.501344)">Phương án</text>
+   </g>
+   <g id="text_6">
+    <text style="font-size: 15.12px; font-family: 'DejaVu Sans', 'Bitstream Vera Sans', 'Computer Modern Sans Serif', 'Lucida Grande', 'Verdana', 'Geneva', 'Lucid', 'Arial', 'Helvetica', 'Avant Garde', sans-serif; text-anchor: end; fill: #405d70" x="498.96" y="197.537962" transform="rotate(-0 498.96 197.537962)">MAE (pp)</text>
+   </g>
+   <g id="text_7">
+    <text style="font-size: 15.12px; font-family: 'DejaVu Sans', 'Bitstream Vera Sans', 'Computer Modern Sans Serif', 'Lucida Grande', 'Verdana', 'Geneva', 'Lucid', 'Arial', 'Helvetica', 'Avant Garde', sans-serif; text-anchor: end; fill: #405d70" x="684.72" y="197.537962" transform="rotate(-0 684.72 197.537962)">IoU</text>
+   </g>
+   <g id="text_8">
+    <text style="font-size: 15.12px; font-family: 'DejaVu Sans', 'Bitstream Vera Sans', 'Computer Modern Sans Serif', 'Lucida Grande', 'Verdana', 'Geneva', 'Lucid', 'Arial', 'Helvetica', 'Avant Garde', sans-serif; text-anchor: end; fill: #405d70" x="828" y="197.537962" transform="rotate(-0 828 197.537962)">FP</text>
+   </g>
+   <g id="text_9">
+    <text style="font-size: 15.12px; font-family: 'DejaVu Sans', 'Bitstream Vera Sans', 'Computer Modern Sans Serif', 'Lucida Grande', 'Verdana', 'Geneva', 'Lucid', 'Arial', 'Helvetica', 'Avant Garde', sans-serif; text-anchor: end; fill: #405d70" x="963.36" y="197.537962" transform="rotate(-0 963.36 197.537962)">FN</text>
+   </g>
+   <g id="text_10">
+    <text style="font-size: 15.12px; font-family: 'DejaVu Sans', 'Bitstream Vera Sans', 'Computer Modern Sans Serif', 'Lucida Grande', 'Verdana', 'Geneva', 'Lucid', 'Arial', 'Helvetica', 'Avant Garde', sans-serif; text-anchor: end; fill: #405d70" x="1097.28" y="197.537962" transform="rotate(-0 1097.28 197.537962)">Ảnh SE</text>
+   </g>
+   <g id="text_11">
+    <text style="font-size: 16.56px; font-family: 'DejaVu Sans', 'Bitstream Vera Sans', 'Computer Modern Sans Serif', 'Lucida Grande', 'Verdana', 'Geneva', 'Lucid', 'Arial', 'Helvetica', 'Avant Garde', sans-serif; text-anchor: start; fill: #122f41" x="50.4" y="237.909037" transform="rotate(-0 50.4 237.909037)">Luôn A, bỏ phiếu</text>
+   </g>
+   <g id="text_12">
+    <text style="font-size: 16.56px; font-family: 'DejaVu Sans', 'Bitstream Vera Sans', 'Computer Modern Sans Serif', 'Lucida Grande', 'Verdana', 'Geneva', 'Lucid', 'Arial', 'Helvetica', 'Avant Garde', sans-serif; text-anchor: end; fill: #122f41" x="498.96" y="237.505387" transform="rotate(-0 498.96 237.505387)">5,63</text>
+   </g>
+   <g id="text_13">
+    <text style="font-size: 16.56px; font-family: 'DejaVu Sans', 'Bitstream Vera Sans', 'Computer Modern Sans Serif', 'Lucida Grande', 'Verdana', 'Geneva', 'Lucid', 'Arial', 'Helvetica', 'Avant Garde', sans-serif; text-anchor: end; fill: #122f41" x="684.72" y="237.505387" transform="rotate(-0 684.72 237.505387)">0,7656</text>
+   </g>
+   <g id="text_14">
+    <text style="font-size: 16.56px; font-family: 'DejaVu Sans', 'Bitstream Vera Sans', 'Computer Modern Sans Serif', 'Lucida Grande', 'Verdana', 'Geneva', 'Lucid', 'Arial', 'Helvetica', 'Avant Garde', sans-serif; text-anchor: end; fill: #122f41" x="828" y="237.505387" transform="rotate(-0 828 237.505387)">7,28%</text>
+   </g>
+   <g id="text_15">
+    <text style="font-size: 16.56px; font-family: 'DejaVu Sans', 'Bitstream Vera Sans', 'Computer Modern Sans Serif', 'Lucida Grande', 'Verdana', 'Geneva', 'Lucid', 'Arial', 'Helvetica', 'Avant Garde', sans-serif; text-anchor: end; fill: #122f41" x="963.36" y="237.505387" transform="rotate(-0 963.36 237.505387)">2,36%</text>
+   </g>
+   <g id="text_16">
+    <text style="font-size: 16.56px; font-family: 'DejaVu Sans', 'Bitstream Vera Sans', 'Computer Modern Sans Serif', 'Lucida Grande', 'Verdana', 'Geneva', 'Lucid', 'Arial', 'Helvetica', 'Avant Garde', sans-serif; text-anchor: end; fill: #122f41" x="1097.28" y="237.505387" transform="rotate(-0 1097.28 237.505387)">0</text>
+   </g>
+   <g id="text_17">
+    <text style="font-size: 16.56px; font-family: 'DejaVu Sans', 'Bitstream Vera Sans', 'Computer Modern Sans Serif', 'Lucida Grande', 'Verdana', 'Geneva', 'Lucid', 'Arial', 'Helvetica', 'Avant Garde', sans-serif; text-anchor: start; fill: #122f41" x="50.4" y="277.46505" transform="rotate(-0 50.4 277.46505)">Luôn B, hồi quy trên BSE</text>
+   </g>
+   <g id="text_18">
+    <text style="font-size: 16.56px; font-family: 'DejaVu Sans', 'Bitstream Vera Sans', 'Computer Modern Sans Serif', 'Lucida Grande', 'Verdana', 'Geneva', 'Lucid', 'Arial', 'Helvetica', 'Avant Garde', sans-serif; text-anchor: end; fill: #122f41" x="498.96" y="277.105388" transform="rotate(-0 498.96 277.105388)">8,50</text>
+   </g>
+   <g id="text_19">
+    <text style="font-size: 16.56px; font-family: 'DejaVu Sans', 'Bitstream Vera Sans', 'Computer Modern Sans Serif', 'Lucida Grande', 'Verdana', 'Geneva', 'Lucid', 'Arial', 'Helvetica', 'Avant Garde', sans-serif; text-anchor: end; fill: #122f41" x="684.72" y="277.105388" transform="rotate(-0 684.72 277.105388)">0,6997</text>
+   </g>
+   <g id="text_20">
+    <text style="font-size: 16.56px; font-family: 'DejaVu Sans', 'Bitstream Vera Sans', 'Computer Modern Sans Serif', 'Lucida Grande', 'Verdana', 'Geneva', 'Lucid', 'Arial', 'Helvetica', 'Avant Garde', sans-serif; text-anchor: end; fill: #122f41" x="828" y="277.105388" transform="rotate(-0 828 277.105388)">3,62%</text>
+   </g>
+   <g id="text_21">
+    <text style="font-size: 16.56px; font-family: 'DejaVu Sans', 'Bitstream Vera Sans', 'Computer Modern Sans Serif', 'Lucida Grande', 'Verdana', 'Geneva', 'Lucid', 'Arial', 'Helvetica', 'Avant Garde', sans-serif; text-anchor: end; fill: #122f41" x="963.36" y="277.105388" transform="rotate(-0 963.36 277.105388)">9,22%</text>
+   </g>
+   <g id="text_22">
+    <text style="font-size: 16.56px; font-family: 'DejaVu Sans', 'Bitstream Vera Sans', 'Computer Modern Sans Serif', 'Lucida Grande', 'Verdana', 'Geneva', 'Lucid', 'Arial', 'Helvetica', 'Avant Garde', sans-serif; text-anchor: end; fill: #122f41" x="1097.28" y="277.105388" transform="rotate(-0 1097.28 277.105388)">0</text>
+   </g>
+   <g id="text_23">
+    <text style="font-size: 16.56px; font-family: 'DejaVu Sans', 'Bitstream Vera Sans', 'Computer Modern Sans Serif', 'Lucida Grande', 'Verdana', 'Geneva', 'Lucid', 'Arial', 'Helvetica', 'Avant Garde', sans-serif; text-anchor: start; fill: #122f41" x="50.4" y="317.06505" transform="rotate(-0 50.4 317.06505)">Luôn C, hồi quy trên BSE và SE</text>
+   </g>
+   <g id="text_24">
+    <text style="font-size: 16.56px; font-family: 'DejaVu Sans', 'Bitstream Vera Sans', 'Computer Modern Sans Serif', 'Lucida Grande', 'Verdana', 'Geneva', 'Lucid', 'Arial', 'Helvetica', 'Avant Garde', sans-serif; text-anchor: end; fill: #122f41" x="498.96" y="316.705387" transform="rotate(-0 498.96 316.705387)">6,72</text>
+   </g>
+   <g id="text_25">
+    <text style="font-size: 16.56px; font-family: 'DejaVu Sans', 'Bitstream Vera Sans', 'Computer Modern Sans Serif', 'Lucida Grande', 'Verdana', 'Geneva', 'Lucid', 'Arial', 'Helvetica', 'Avant Garde', sans-serif; text-anchor: end; fill: #122f41" x="684.72" y="316.705387" transform="rotate(-0 684.72 316.705387)">0,7386</text>
+   </g>
+   <g id="text_26">
+    <text style="font-size: 16.56px; font-family: 'DejaVu Sans', 'Bitstream Vera Sans', 'Computer Modern Sans Serif', 'Lucida Grande', 'Verdana', 'Geneva', 'Lucid', 'Arial', 'Helvetica', 'Avant Garde', sans-serif; text-anchor: end; fill: #122f41" x="828" y="316.705387" transform="rotate(-0 828 316.705387)">2,02%</text>
+   </g>
+   <g id="text_27">
+    <text style="font-size: 16.56px; font-family: 'DejaVu Sans', 'Bitstream Vera Sans', 'Computer Modern Sans Serif', 'Lucida Grande', 'Verdana', 'Geneva', 'Lucid', 'Arial', 'Helvetica', 'Avant Garde', sans-serif; text-anchor: end; fill: #122f41" x="963.36" y="316.705387" transform="rotate(-0 963.36 316.705387)">7,81%</text>
+   </g>
+   <g id="text_28">
+    <text style="font-size: 16.56px; font-family: 'DejaVu Sans', 'Bitstream Vera Sans', 'Computer Modern Sans Serif', 'Lucida Grande', 'Verdana', 'Geneva', 'Lucid', 'Arial', 'Helvetica', 'Avant Garde', sans-serif; text-anchor: end; fill: #122f41" x="1097.28" y="316.705387" transform="rotate(-0 1097.28 316.705387)">12</text>
+   </g>
+   <g id="text_29">
+    <text style="font-size: 16.56px; font-family: 'DejaVu Sans', 'Bitstream Vera Sans', 'Computer Modern Sans Serif', 'Lucida Grande', 'Verdana', 'Geneva', 'Lucid', 'Arial', 'Helvetica', 'Avant Garde', sans-serif; text-anchor: start; fill: #122f41" x="50.4" y="356.988487" transform="rotate(-0 50.4 356.988487)">Giữ luật, thay C bằng B</text>
+   </g>
+   <g id="text_30">
+    <text style="font-size: 16.56px; font-family: 'DejaVu Sans', 'Bitstream Vera Sans', 'Computer Modern Sans Serif', 'Lucida Grande', 'Verdana', 'Geneva', 'Lucid', 'Arial', 'Helvetica', 'Avant Garde', sans-serif; text-anchor: end; fill: #122f41" x="498.96" y="356.305387" transform="rotate(-0 498.96 356.305387)">3,58 ± 0,35</text>
+   </g>
+   <g id="text_31">
+    <text style="font-size: 16.56px; font-family: 'DejaVu Sans', 'Bitstream Vera Sans', 'Computer Modern Sans Serif', 'Lucida Grande', 'Verdana', 'Geneva', 'Lucid', 'Arial', 'Helvetica', 'Avant Garde', sans-serif; text-anchor: end; fill: #122f41" x="684.72" y="356.305387" transform="rotate(-0 684.72 356.305387)">0,7742</text>
+   </g>
+   <g id="text_32">
+    <text style="font-size: 16.56px; font-family: 'DejaVu Sans', 'Bitstream Vera Sans', 'Computer Modern Sans Serif', 'Lucida Grande', 'Verdana', 'Geneva', 'Lucid', 'Arial', 'Helvetica', 'Avant Garde', sans-serif; text-anchor: end; fill: #122f41" x="828" y="356.305387" transform="rotate(-0 828 356.305387)">4,40%</text>
+   </g>
+   <g id="text_33">
+    <text style="font-size: 16.56px; font-family: 'DejaVu Sans', 'Bitstream Vera Sans', 'Computer Modern Sans Serif', 'Lucida Grande', 'Verdana', 'Geneva', 'Lucid', 'Arial', 'Helvetica', 'Avant Garde', sans-serif; text-anchor: end; fill: #122f41" x="963.36" y="356.305387" transform="rotate(-0 963.36 356.305387)">4,00%</text>
+   </g>
+   <g id="text_34">
+    <text style="font-size: 16.56px; font-family: 'DejaVu Sans', 'Bitstream Vera Sans', 'Computer Modern Sans Serif', 'Lucida Grande', 'Verdana', 'Geneva', 'Lucid', 'Arial', 'Helvetica', 'Avant Garde', sans-serif; text-anchor: end; fill: #122f41" x="1097.28" y="356.305387" transform="rotate(-0 1097.28 356.305387)">0</text>
+   </g>
+   <g id="text_35">
+    <text style="font-size: 16.56px; font-family: 'DejaVu Sans', 'Bitstream Vera Sans', 'Computer Modern Sans Serif', 'Lucida Grande', 'Verdana', 'Geneva', 'Lucid', 'Arial', 'Helvetica', 'Avant Garde', sans-serif; text-anchor: start; fill: #00786d" x="50.4" y="396.103331" transform="rotate(-0 50.4 396.103331)">Adaptive SE, đủ đặc trưng</text>
+   </g>
+   <g id="text_36">
+    <text style="font-size: 16.56px; font-family: 'DejaVu Sans', 'Bitstream Vera Sans', 'Computer Modern Sans Serif', 'Lucida Grande', 'Verdana', 'Geneva', 'Lucid', 'Arial', 'Helvetica', 'Avant Garde', sans-serif; text-anchor: end; fill: #00786d" x="498.96" y="395.905388" transform="rotate(-0 498.96 395.905388)">2,68 ± 0,36</text>
+   </g>
+   <g id="text_37">
+    <text style="font-size: 16.56px; font-family: 'DejaVu Sans', 'Bitstream Vera Sans', 'Computer Modern Sans Serif', 'Lucida Grande', 'Verdana', 'Geneva', 'Lucid', 'Arial', 'Helvetica', 'Avant Garde', sans-serif; text-anchor: end; fill: #00786d" x="684.72" y="395.905388" transform="rotate(-0 684.72 395.905388)">0,7886</text>
+   </g>
+   <g id="text_38">
+    <text style="font-size: 16.56px; font-family: 'DejaVu Sans', 'Bitstream Vera Sans', 'Computer Modern Sans Serif', 'Lucida Grande', 'Verdana', 'Geneva', 'Lucid', 'Arial', 'Helvetica', 'Avant Garde', sans-serif; text-anchor: end; fill: #00786d" x="828" y="395.905388" transform="rotate(-0 828 395.905388)">3,46%</text>
+   </g>
+   <g id="text_39">
+    <text style="font-size: 16.56px; font-family: 'DejaVu Sans', 'Bitstream Vera Sans', 'Computer Modern Sans Serif', 'Lucida Grande', 'Verdana', 'Geneva', 'Lucid', 'Arial', 'Helvetica', 'Avant Garde', sans-serif; text-anchor: end; fill: #00786d" x="963.36" y="395.905388" transform="rotate(-0 963.36 395.905388)">3,96%</text>
+   </g>
+   <g id="text_40">
+    <text style="font-size: 16.56px; font-family: 'DejaVu Sans', 'Bitstream Vera Sans', 'Computer Modern Sans Serif', 'Lucida Grande', 'Verdana', 'Geneva', 'Lucid', 'Arial', 'Helvetica', 'Avant Garde', sans-serif; text-anchor: end; fill: #00786d" x="1097.28" y="395.905388" transform="rotate(-0 1097.28 395.905388)">1</text>
+   </g>
+   <g id="text_41">
+    <text style="font-size: 18.72px; font-family: 'DejaVu Sans', 'Bitstream Vera Sans', 'Computer Modern Sans Serif', 'Lucida Grande', 'Verdana', 'Geneva', 'Lucid', 'Arial', 'Helvetica', 'Avant Garde', sans-serif; text-anchor: start; fill: #122f41" x="42.48" y="452.616525" transform="rotate(-0 42.48 452.616525)">Khi nào cần thêm SE?</text>
+   </g>
+   <g id="text_42">
+    <text style="font-size: 15.84px; font-family: 'DejaVu Sans', 'Bitstream Vera Sans', 'Computer Modern Sans Serif', 'Lucida Grande', 'Verdana', 'Geneva', 'Lucid', 'Arial', 'Helvetica', 'Avant Garde', sans-serif; text-anchor: start; fill: #122f41" x="42.48" y="487.5057" transform="rotate(-0 42.48 487.5057)">Nếu d = |A − B| ≤ 10 pp, chọn B. Nếu d &gt; 10 pp,</text>
+   </g>
+   <g id="text_43">
+    <text style="font-size: 15.84px; font-family: 'DejaVu Sans', 'Bitstream Vera Sans', 'Computer Modern Sans Serif', 'Lucida Grande', 'Verdana', 'Geneva', 'Lucid', 'Arial', 'Helvetica', 'Avant Garde', sans-serif; text-anchor: start; fill: #122f41" x="42.48" y="512.4114" transform="rotate(-0 42.48 512.4114)">chọn A khi s ≤ 5 pp và chụp SE để dùng C khi s &gt; 5 pp.</text>
+   </g>
+   <g id="text_44">
+    <text style="font-size: 15.84px; font-family: 'DejaVu Sans', 'Bitstream Vera Sans', 'Computer Modern Sans Serif', 'Lucida Grande', 'Verdana', 'Geneva', 'Lucid', 'Arial', 'Helvetica', 'Avant Garde', sans-serif; text-anchor: start; fill: #122f41" x="42.48" y="536.4657" transform="rotate(-0 42.48 536.4657)">s đo độ nhạy của tỷ phần A với ngưỡng phân đoạn.</text>
+   </g>
+   <g id="text_45">
+    <text style="font-size: 18.72px; font-family: 'DejaVu Sans', 'Bitstream Vera Sans', 'Computer Modern Sans Serif', 'Lucida Grande', 'Verdana', 'Geneva', 'Lucid', 'Arial', 'Helvetica', 'Avant Garde', sans-serif; text-anchor: start; fill: #122f41" x="617.04" y="453.575925" transform="rotate(-0 617.04 453.575925)">Giới hạn của phép kiểm tra</text>
+   </g>
+   <g id="text_46">
+    <text style="font-size: 15.84px; font-family: 'DejaVu Sans', 'Bitstream Vera Sans', 'Computer Modern Sans Serif', 'Lucida Grande', 'Verdana', 'Geneva', 'Lucid', 'Arial', 'Helvetica', 'Avant Garde', sans-serif; text-anchor: start; fill: #122f41" x="617.04" y="488.078663" transform="rotate(-0 617.04 488.078663)">Nhóm chọn ngưỡng 10/5 sau khi xem ba mẫu này.</text>
+   </g>
+   <g id="text_47">
+    <text style="font-size: 15.84px; font-family: 'DejaVu Sans', 'Bitstream Vera Sans', 'Computer Modern Sans Serif', 'Lucida Grande', 'Verdana', 'Geneva', 'Lucid', 'Arial', 'Helvetica', 'Avant Garde', sans-serif; text-anchor: start; fill: #122f41" x="617.04" y="512.4114" transform="rotate(-0 617.04 512.4114)">20 seed chỉ thay đổi cách lấy pixel huấn luyện.</text>
+   </g>
+   <g id="text_48">
+    <text style="font-size: 15.84px; font-family: 'DejaVu Sans', 'Bitstream Vera Sans', 'Computer Modern Sans Serif', 'Lucida Grande', 'Verdana', 'Geneva', 'Lucid', 'Arial', 'Helvetica', 'Avant Garde', sans-serif; text-anchor: start; fill: #122f41" x="617.04" y="536.4657" transform="rotate(-0 617.04 536.4657)">Cả 13 lần vượt 5 pp đều ở cùng một vùng.</text>
+   </g>
+   <g id="text_49">
+    <text style="font-size: 12.24px; font-family: 'DejaVu Sans', 'Bitstream Vera Sans', 'Computer Modern Sans Serif', 'Lucida Grande', 'Verdana', 'Geneva', 'Lucid', 'Arial', 'Helvetica', 'Avant Garde', sans-serif; text-anchor: start; fill: #405d70" x="41.76" y="627.2379" transform="rotate(-0 41.76 627.2379)">MAE tính bằng điểm phần trăm (pp). Dấu ± chỉ độ lệch chuẩn giữa các seed. FP và FN tính trên toàn ảnh. B dùng 21 đặc trưng, C dùng 46.</text>
+   </g>
+  </g>
+ </g>
+ <defs>
+  <clipPath id="p2a7873b0c5">
+   <rect x="0" y="0" width="1152" height="648"/>
+  </clipPath>
+ </defs>
+</svg>

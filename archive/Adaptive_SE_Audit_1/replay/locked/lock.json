@@ -1,0 +1,185 @@
+{
+  "features": {
+    "BSE": 12,
+    "pair": 28
+  },
+  "locked_at_utc": "2026-12-16T04:37:37.340246+00:00",
+  "models": {
+    "except_AsCast": {
+      "train_ids": [
+        "Q980_0h_WC_Detail_Nital",
+        "Q980_0h_WC_Detail_Vilella",
+        "Q980_0h_WC_Overview_Nital",
+        "Q980_0h_WC_Overview_Vilella",
+        "Q980_9h_AC_Detail_Nital",
+        "Q980_9h_AC_Detail_Vilella",
+        "Q980_9h_AC_Overview_Nital",
+        "Q980_9h_AC_Overview_Vilella"
+      ],
+      "training_specimens": [
+        "Q980_0h_WC",
+        "Q980_9h_AC"
+      ]
+    },
+    "except_Q980_0h_WC": {
+      "train_ids": [
+        "AsCast_Detail_Nital",
+        "AsCast_Detail_Vilella",
+        "AsCast_Overview_Nital",
+        "AsCast_Overview_Vilella",
+        "Q980_9h_AC_Detail_Nital",
+        "Q980_9h_AC_Detail_Vilella",
+        "Q980_9h_AC_Overview_Nital",
+        "Q980_9h_AC_Overview_Vilella"
+      ],
+      "training_specimens": [
+        "AsCast",
+        "Q980_9h_AC"
+      ]
+    },
+    "except_Q980_9h_AC": {
+      "train_ids": [
+        "AsCast_Detail_Nital",
+        "AsCast_Detail_Vilella",
+        "AsCast_Overview_Nital",
+        "AsCast_Overview_Vilella",
+        "Q980_0h_WC_Detail_Nital",
+        "Q980_0h_WC_Detail_Vilella",
+        "Q980_0h_WC_Overview_Nital",
+        "Q980_0h_WC_Overview_Vilella"
+      ],
+      "training_specimens": [
+        "AsCast",
+        "Q980_0h_WC"
+      ]
+    },
+    "external": {
+      "train_ids": [
+        "AsCast_Detail_Nital",
+        "AsCast_Detail_Vilella",
+        "AsCast_Overview_Nital",
+        "AsCast_Overview_Vilella",
+        "Q980_0h_WC_Detail_Nital",
+        "Q980_0h_WC_Detail_Vilella",
+        "Q980_0h_WC_Overview_Nital",
+        "Q980_0h_WC_Overview_Vilella",
+        "Q980_9h_AC_Detail_Nital",
+        "Q980_9h_AC_Detail_Vilella",
+        "Q980_9h_AC_Overview_Nital",
+        "Q980_9h_AC_Overview_Vilella"
+      ],
+      "training_specimens": [
+        "AsCast",
+        "Q980_0h_WC",
+        "Q980_9h_AC"
+      ]
+    }
+  },
+  "name": "Adaptive SE v3 (fixed)",
+  "pixels_per_roi": 4096,
+  "protocol": [
+    "Score every eligible independent specimen with external.npz trained on all 12 development ROIs. No threshold, seed or feature changes.",
+    "Use 1024x1024 benchmark inputs with aligned low BSE, low SE if requested and binary reference of same target. Flag unverified provenance or overlap.",
+    "Absolute area fraction error in pp. Wrong iff error >5. Macro specimen MAE and IoU, SE count and relative cost if dwell known. Report all regions.",
+    "For any further views of original three specimens always exclude their specimen and label as internal.",
+    "Secondary internal shift check if independent specimens unavailable. Swap BSE low with BSE high, SE low with SE high, then both. Test every ROI with its held-out model. Do not interpret as independent or as low dose."
+  ],
+  "rule": "adaptive|10|5|1|no_texture",
+  "seed": 17,
+  "sha256": {
+    "estimates.py": "3b8f66a7ca981dd4471531f67498c1254a712007e121063eff3a46d135fad11d",
+    "except_AsCast.npz": "a92c5e68a472c3bf3068331f05775c71090769f8b66e026040a94acbf9ef4893",
+    "except_Q980_0h_WC.npz": "a1f877360cb62c8ba12123f8c5fa4adb4a105eda0ca89b68f58668ebb9e4cfc9",
+    "except_Q980_9h_AC.npz": "928fab52475a804b2252e88bf5a9d20dd815a91ce0165e517efef8d68d5675c6",
+    "external.npz": "02c232cd6fa83d0845558de885d9434b57d2a46e7e4233dc4b1ca7ca80f1810c",
+    "freeze.py": "5a69a41a34648d24f527225e8941863642314bdf34a3252fa943130f4515aa72",
+    "locked.py": "8a69f8f0b91eb67a48f4408cf7aaa835bc2f08378201120c408d0d896deb718f",
+    "margin.py": "5fcf019bdaff3373f1c4a2f8b5d7063e9ee2d4cfc55f1306391f506a5526b1ea",
+    "method.py": "09291194f13efbe2507d592ef8a738457ba43488890e23142e19a8fe1dbb703e",
+    "models.py": "e48682d2919d2f4e9ce5338ffcf594d703e8f4be55bf977e38751f22795c86e3",
+    "selection.py": "3f3616dc238fcca9a91f2ab9db4abda8c2e48e3ef7b104bf8dbfc765e6e7106d",
+    "sem_io.py": "8930b83b9399b419c67d3e9273b44b2fb56b4a3f0d44b0a69718e32dfe14e697",
+    "versions.txt": "1e7ac612bb57c65659f62a38a593e0780a1cd3b28ad283b9f171005e31b5f9ae"
+  },
+  "source_data": {
+    "AsCast_Detail_Nital": {
+      "bse_low": "7a6b2be2eb26bd42cb6543440ca8e922de7ccbce9c14a33d38c69a1438d9305a",
+      "label": "8d9cf0492192a3dba699eda8670bfec20dbd82406224fde275c83e4eed9b817e",
+      "se_low": "952fabd140c82c6cc8e000db11b40c28256d6598a805b72fb756fe125008a884",
+      "specimen": "AsCast"
+    },
+    "AsCast_Detail_Vilella": {
+      "bse_low": "5b6405c77057d19aee4bda02d931dd877525c297130ad118d02a5c1d883c16dc",
+      "label": "e780db1ab94721b916016e9c7d6a7902db95c08d24cabbb7d96578cabe6db942",
+      "se_low": "81cd925e22d8199b095a862e3cf049b340adb0876c6bacddb864bd7b47aff7fd",
+      "specimen": "AsCast"
+    },
+    "AsCast_Overview_Nital": {
+      "bse_low": "699df2c489aeb972855ec1b37a95386bee8217b98a566e9c2d45e47d63ab826f",
+      "label": "6b2d397c42edcc24a1a514c86a48f106ea64c33fcc01adf27f3969dd87f9b52f",
+      "se_low": "b975b0cc763000c1b1015dc3e0469b322cb6f38601abc028293660d6f7bef852",
+      "specimen": "AsCast"
+    },
+    "AsCast_Overview_Vilella": {
+      "bse_low": "09565c735d6b599b3b804a07ace86b0201057c5e4678a35933ec3d9102da94ae",
+      "label": "fe2df157e35ee2136f49f605356e0b80dc30e6b132d058a910d593ca71c70eca",
+      "se_low": "32f89a0908e4636d971c86c7e4f42340584e75fe14ffe21e65046b27e91c6694",
+      "specimen": "AsCast"
+    },
+    "Q980_0h_WC_Detail_Nital": {
+      "bse_low": "7bd8bffaae7abee6446f00f1ad227c1d5b7af61c4f36850bd5288b095edfbe5f",
+      "label": "5ae97261cc6445db501ed74727cbabd5a62d7560f24fa737e97f50fdb2604a1b",
+      "se_low": "0ef698af5b2a642ad541ebd524913a8a3aa11267e8f41c74127ee120c1f46b5b",
+      "specimen": "Q980_0h_WC"
+    },
+    "Q980_0h_WC_Detail_Vilella": {
+      "bse_low": "13289916ca134f7b4057e63a742aac6adf6054595c2e9f972b7db737b8d86604",
+      "label": "7a33984f2e38a32f34cadb0303f70a141e963b27e007d7c79a00351c61d0a754",
+      "se_low": "1e28b7a2146e2d42691ff93b2de129c06323b64b401e8bbea4f8a19b6118190e",
+      "specimen": "Q980_0h_WC"
+    },
+    "Q980_0h_WC_Overview_Nital": {
+      "bse_low": "91ef4253df6a19a28a0036ff4731bc9f252d12c686c600cf3f2167c06bb2517c",
+      "label": "2f888c436b59796a77a56e645fc451d13de5e9bbd715e909faaa4e06379d0877",
+      "se_low": "46bab062ca59d33d651510bc51a5077a1a68ab66f99e12f44878cda108e65d62",
+      "specimen": "Q980_0h_WC"
+    },
+    "Q980_0h_WC_Overview_Vilella": {
+      "bse_low": "7c057f9854b96747868dc8dd83937d2bd643feaded81fdecddc29a1c66ce8105",
+      "label": "a97ea3ddf483ca8b2f282d2259196162da01b4838a48e84386ff0a408588f233",
+      "se_low": "9ec8a7c28ebf8a74dd3a1ff9fdaec67632bb1bae053d8ccfa388dc79e3ee0d74",
+      "specimen": "Q980_0h_WC"
+    },
+    "Q980_9h_AC_Detail_Nital": {
+      "bse_low": "fe7aca3463e9dc01d9557cd9e0c44588365e898adffba55717377b08b8212e53",
+      "label": "e00c87b3331fa2175209e7e0b3d094767e14538659e08ac1a9ca7bbe24ad3b88",
+      "se_low": "910f4322c2e9e3c8d4075ffbe37bd7f0be4a7607a7be5af1af52f6d9ee9825fc",
+      "specimen": "Q980_9h_AC"
+    },
+    "Q980_9h_AC_Detail_Vilella": {
+      "bse_low": "07d23088c1e26d047eb7df58ef43b8e74f47d368f0f8de33b467a4254a594931",
+      "label": "26cde33b961dc048f246c13bfc59fc714c2de5bae1246ff328005d30ebac2bff",
+      "se_low": "f28cb53f26ec19f860b436ae0894f53876d9120dcb4598bf4f572b80e6545636",
+      "specimen": "Q980_9h_AC"
+    },
+    "Q980_9h_AC_Overview_Nital": {
+      "bse_low": "4dc00e7695d1962e1d9dee399240fd0c9c669fe804bc39c2b4392790801c1c1a",
+      "label": "60a4f66e0b65782fce36d5862a60fc793a3cf1261dd08b2587a900cdeb5a211f",
+      "se_low": "25ac2669108f50acd07e23a69eaac24de51fb083350dc92d47793b521c10633b",
+      "specimen": "Q980_9h_AC"
+    },
+    "Q980_9h_AC_Overview_Vilella": {
+      "bse_low": "cc0b0785a251a4e1e3d03375350c75b3ef7f8404e6dea02a3d8a22e29951bc84",
+      "label": "23c5a54ff0e8bc7c55a62a792363a03eafba2ed316025007f51ef55beec4d039",
+      "se_low": "5203ff727c62be94e9b4358a4c4044ea0becd3907c4902caa2a2f94cba95a0ab",
+      "specimen": "Q980_9h_AC"
+    }
+  },
+  "versions": {
+    "numpy": "2.3.5",
+    "opencv": "5.0.0",
+    "python": "3.14.0",
+    "scipy": "1.16.3",
+    "sklearn": "1.8.0"
+  }
+}

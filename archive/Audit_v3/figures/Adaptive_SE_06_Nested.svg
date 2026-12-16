@@ -1,0 +1,196 @@
+<?xml version="1.0" encoding="utf-8" standalone="no"?>
+<!DOCTYPE svg PUBLIC "-//W3C//DTD SVG 1.1//EN"
+  "http://www.w3.org/Graphics/SVG/1.1/DTD/svg11.dtd">
+<svg xmlns:xlink="http://www.w3.org/1999/xlink" width="1152pt" height="648pt" viewBox="0 0 1152 648" xmlns="http://www.w3.org/2000/svg" version="1.1">
+ <metadata>
+  <rdf:RDF xmlns:dc="http://purl.org/dc/elements/1.1/" xmlns:cc="http://creativecommons.org/ns#" xmlns:rdf="http://www.w3.org/1999/02/22-rdf-syntax-ns#">
+   <cc:Work>
+    <dc:type rdf:resource="http://purl.org/dc/dcmitype/StillImage"/>
+    <dc:date>2026-12-16T19:27:30.396997</dc:date>
+    <dc:format>image/svg+xml</dc:format>
+    <dc:creator>
+     <cc:Agent>
+      <dc:title>Matplotlib v3.10.8, https://matplotlib.org/</dc:title>
+     </cc:Agent>
+    </dc:creator>
+   </cc:Work>
+  </rdf:RDF>
+ </metadata>
+ <defs>
+  <style type="text/css">*{stroke-linejoin: round; stroke-linecap: butt}</style>
+ </defs>
+ <g id="figure_1">
+  <g id="patch_1">
+   <path d="M 0 648 
+L 1152 648 
+L 1152 0 
+L 0 0 
+z
+" style="fill: #ffffff"/>
+  </g>
+  <g id="axes_1">
+   <g id="patch_2">
+    <path d="M 41.76 23.04 
+L 46.08 23.04 
+Q 46.08 23.04 46.08 23.04 
+L 46.08 40.32 
+Q 46.08 40.32 46.08 40.32 
+L 41.76 40.32 
+Q 41.76 40.32 41.76 40.32 
+L 41.76 23.04 
+Q 41.76 23.04 41.76 23.04 
+z
+" clip-path="url(#pfa89fa26ef)" style="fill: #00786d"/>
+   </g>
+   <g id="patch_3">
+    <path d="M 47.52 568.8 
+L 1105.92 568.8 
+Q 1111.68 568.8 1111.68 574.56 
+L 1111.68 609.84 
+Q 1111.68 615.6 1105.92 615.6 
+L 47.52 615.6 
+Q 41.76 615.6 41.76 609.84 
+L 41.76 574.56 
+Q 41.76 568.8 47.52 568.8 
+z
+" clip-path="url(#pfa89fa26ef)" style="fill: #122f41"/>
+   </g>
+   <g id="line2d_1">
+    <path d="M 42.48 108.72 
+L 1109.52 108.72 
+" clip-path="url(#pfa89fa26ef)" style="fill: none; stroke: #cddee1; stroke-width: 1.224; stroke-linecap: round"/>
+   </g>
+   <g id="line2d_2">
+    <path d="M 41.76 277.92 
+L 1110.24 277.92 
+" clip-path="url(#pfa89fa26ef)" style="fill: none; stroke: #cddee1; stroke-width: 1.08; stroke-linecap: round"/>
+   </g>
+   <g id="line2d_3">
+    <path d="M 41.76 391.68 
+L 1110.24 391.68 
+" clip-path="url(#pfa89fa26ef)" style="fill: none; stroke: #cddee1; stroke-width: 1.08; stroke-linecap: round"/>
+   </g>
+   <g id="line2d_4">
+    <path d="M 576 411.12 
+L 576 552.24 
+" clip-path="url(#pfa89fa26ef)" style="fill: none; stroke: #cddee1; stroke-width: 1.08; stroke-linecap: round"/>
+   </g>
+   <g id="text_1">
+    <text style="font-size: 14.4px; font-family: 'Segoe UI', Arial, sans-serif; text-anchor: start; fill: #00786d" x="56.88" y="34.63425" transform="rotate(-0 56.88 34.63425)">ADAPTIVE SE</text>
+   </g>
+   <g id="text_2">
+    <text style="font-size: 12.96px; font-family: 'Segoe UI', Arial, sans-serif; text-anchor: end; fill: #405d70" x="1108.8" y="35.643825" transform="rotate(-0 1108.8 35.643825)">MicHack3    /    KIỂM ĐỊNH     06 / 06</text>
+   </g>
+   <g id="text_3">
+    <text style="font-size: 32.4px; font-family: 'Segoe UI', Arial, sans-serif; text-anchor: start; fill: #122f41" x="40.32" y="83.658656" transform="rotate(-0 40.32 83.658656)">Nested LOSO cho MAE 2,86 pp trên ba mẫu phát triển</text>
+   </g>
+   <g id="text_4">
+    <text style="font-size: 18.72px; font-family: 'Segoe UI', Arial, sans-serif; text-anchor: start; fill: #122f41" x="41.76" y="154.178775" transform="rotate(-0 41.76 154.178775)">Ba mẫu, mỗi mẫu có bốn vùng</text>
+   </g>
+   <g id="text_5">
+    <text style="font-size: 16.56px; font-family: 'Segoe UI', Arial, sans-serif; text-anchor: start; fill: #122f41" x="42.48" y="189.504056" transform="rotate(-0 42.48 189.504056)">Mỗi lượt giữ riêng một mẫu để kiểm tra. Hai mẫu còn lại lần lượt làm tập học và tập xác thực.</text>
+   </g>
+   <g id="text_6">
+    <text style="font-size: 16.56px; font-family: 'Segoe UI', Arial, sans-serif; text-anchor: start; fill: #122f41" x="42.48" y="212.66505" transform="rotate(-0 42.48 212.66505)">Vòng trong so sánh hai bộ đặc trưng và 30 cặp ngưỡng. Cả ba lượt đều chọn bộ đầy đủ ở seed 17.</text>
+   </g>
+   <g id="text_7">
+    <text style="font-size: 15.12px; font-family: 'Segoe UI', Arial, sans-serif; text-anchor: start; fill: #405d70" x="42.48" y="266.092087" transform="rotate(-0 42.48 266.092087)">Mẫu giữ riêng</text>
+   </g>
+   <g id="text_8">
+    <text style="font-size: 15.12px; font-family: 'Segoe UI', Arial, sans-serif; text-anchor: end; fill: #405d70" x="406.8" y="265.181344" transform="rotate(-0 406.8 265.181344)">Ngưỡng d / s (pp)</text>
+   </g>
+   <g id="text_9">
+    <text style="font-size: 15.12px; font-family: 'Segoe UI', Arial, sans-serif; text-anchor: end; fill: #405d70" x="593.28" y="265.586513" transform="rotate(-0 593.28 265.586513)">MAE cố định (pp)</text>
+   </g>
+   <g id="text_10">
+    <text style="font-size: 15.12px; font-family: 'Segoe UI', Arial, sans-serif; text-anchor: end; fill: #405d70" x="805.68" y="265.217962" transform="rotate(-0 805.68 265.217962)">MAE nested (pp)</text>
+   </g>
+   <g id="text_11">
+    <text style="font-size: 15.12px; font-family: 'Segoe UI', Arial, sans-serif; text-anchor: end; fill: #405d70" x="1085.04" y="265.181344" transform="rotate(-0 1085.04 265.181344)">Vùng sai &gt; 5 pp, nested</text>
+   </g>
+   <g id="text_12">
+    <text style="font-size: 16.56px; font-family: 'Segoe UI', Arial, sans-serif; text-anchor: start; fill: #122f41" x="42.48" y="304.465388" transform="rotate(-0 42.48 304.465388)">AsCast</text>
+   </g>
+   <g id="text_13">
+    <text style="font-size: 16.56px; font-family: 'Segoe UI', Arial, sans-serif; text-anchor: end; fill: #122f41" x="406.8" y="304.465388" transform="rotate(-0 406.8 304.465388)">10 / 5</text>
+   </g>
+   <g id="text_14">
+    <text style="font-size: 16.56px; font-family: 'Segoe UI', Arial, sans-serif; text-anchor: end; fill: #122f41" x="593.28" y="304.465388" transform="rotate(-0 593.28 304.465388)">2,28</text>
+   </g>
+   <g id="text_15">
+    <text style="font-size: 16.56px; font-family: 'Segoe UI', Arial, sans-serif; text-anchor: end; fill: #122f41" x="805.68" y="304.465388" transform="rotate(-0 805.68 304.465388)">4,20</text>
+   </g>
+   <g id="text_16">
+    <text style="font-size: 16.56px; font-family: 'Segoe UI', Arial, sans-serif; text-anchor: end; fill: #122f41" x="1085.04" y="304.465388" transform="rotate(-0 1085.04 304.465388)">1 / 4</text>
+   </g>
+   <g id="text_17">
+    <text style="font-size: 16.56px; font-family: 'Segoe UI', Arial, sans-serif; text-anchor: start; fill: #122f41" x="42.48" y="337.585388" transform="rotate(-0 42.48 337.585388)">Q980_0h_WC</text>
+   </g>
+   <g id="text_18">
+    <text style="font-size: 16.56px; font-family: 'Segoe UI', Arial, sans-serif; text-anchor: end; fill: #122f41" x="406.8" y="337.585388" transform="rotate(-0 406.8 337.585388)">11 / 5</text>
+   </g>
+   <g id="text_19">
+    <text style="font-size: 16.56px; font-family: 'Segoe UI', Arial, sans-serif; text-anchor: end; fill: #122f41" x="593.28" y="337.585388" transform="rotate(-0 593.28 337.585388)">2,29</text>
+   </g>
+   <g id="text_20">
+    <text style="font-size: 16.56px; font-family: 'Segoe UI', Arial, sans-serif; text-anchor: end; fill: #122f41" x="805.68" y="337.585388" transform="rotate(-0 805.68 337.585388)">2,33</text>
+   </g>
+   <g id="text_21">
+    <text style="font-size: 16.56px; font-family: 'Segoe UI', Arial, sans-serif; text-anchor: end; fill: #122f41" x="1085.04" y="337.585388" transform="rotate(-0 1085.04 337.585388)">0 / 4</text>
+   </g>
+   <g id="text_22">
+    <text style="font-size: 16.56px; font-family: 'Segoe UI', Arial, sans-serif; text-anchor: start; fill: #122f41" x="42.48" y="370.705387" transform="rotate(-0 42.48 370.705387)">Q980_9h_AC</text>
+   </g>
+   <g id="text_23">
+    <text style="font-size: 16.56px; font-family: 'Segoe UI', Arial, sans-serif; text-anchor: end; fill: #122f41" x="406.8" y="370.705387" transform="rotate(-0 406.8 370.705387)">7,5 / 5</text>
+   </g>
+   <g id="text_24">
+    <text style="font-size: 16.56px; font-family: 'Segoe UI', Arial, sans-serif; text-anchor: end; fill: #122f41" x="593.28" y="370.705387" transform="rotate(-0 593.28 370.705387)">1,12</text>
+   </g>
+   <g id="text_25">
+    <text style="font-size: 16.56px; font-family: 'Segoe UI', Arial, sans-serif; text-anchor: end; fill: #122f41" x="805.68" y="370.705387" transform="rotate(-0 805.68 370.705387)">2,04</text>
+   </g>
+   <g id="text_26">
+    <text style="font-size: 16.56px; font-family: 'Segoe UI', Arial, sans-serif; text-anchor: end; fill: #122f41" x="1085.04" y="370.705387" transform="rotate(-0 1085.04 370.705387)">0 / 4</text>
+   </g>
+   <g id="text_27">
+    <text style="font-size: 18px; font-family: 'Segoe UI', Arial, sans-serif; text-anchor: start; fill: #122f41" x="42.48" y="426.512812" transform="rotate(-0 42.48 426.512812)">Mức độ phụ thuộc vào dữ liệu</text>
+   </g>
+   <g id="text_28">
+    <text style="font-size: 15.84px; font-family: 'Segoe UI', Arial, sans-serif; text-anchor: start; fill: #122f41" x="42.48" y="460.1457" transform="rotate(-0 42.48 460.1457)">Nhóm đã xem kết quả của 12 vùng khi chọn 10/5 và</text>
+   </g>
+   <g id="text_29">
+    <text style="font-size: 15.84px; font-family: 'Segoe UI', Arial, sans-serif; text-anchor: start; fill: #122f41" x="42.48" y="484.6257" transform="rotate(-0 42.48 484.6257)">bỏ đặc trưng kết cấu. MAE 1,90 pp là kết quả thăm dò.</text>
+   </g>
+   <g id="text_30">
+    <text style="font-size: 15.84px; font-family: 'Segoe UI', Arial, sans-serif; text-anchor: start; fill: #122f41" x="42.48" y="510.2937" transform="rotate(-0 42.48 510.2937)">Ở seed 17, khi chọn lại cả hai trong vòng trong,</text>
+   </g>
+   <g id="text_31">
+    <text style="font-size: 15.84px; font-family: 'Segoe UI', Arial, sans-serif; text-anchor: start; fill: #122f41" x="42.48" y="534.158662" transform="rotate(-0 42.48 534.158662)">1/12 vùng sai quá 5 pp. Chưa có mẫu độc lập có nhãn.</text>
+   </g>
+   <g id="text_32">
+    <text style="font-size: 18px; font-family: 'Segoe UI', Arial, sans-serif; text-anchor: start; fill: #122f41" x="604.8" y="427.553437" transform="rotate(-0 604.8 427.553437)">20 lần lấy mẫu pixel với seed 0–19</text>
+   </g>
+   <g id="text_33">
+    <text style="font-size: 15.84px; font-family: 'Segoe UI', Arial, sans-serif; text-anchor: start; fill: #122f41" x="604.8" y="460.718662" transform="rotate(-0 604.8 460.718662)">Mỗi seed chọn 4.096 pixel mỗi vùng huấn luyện.</text>
+   </g>
+   <g id="text_34">
+    <text style="font-size: 15.84px; font-family: 'Segoe UI', Arial, sans-serif; text-anchor: start; fill: #122f41" x="604.8" y="484.667775" transform="rotate(-0 604.8 484.667775)">MAE cố định từ 1,79 đến 1,95 pp. Cả 20 lần đều</text>
+   </g>
+   <g id="text_35">
+    <text style="font-size: 15.84px; font-family: 'Segoe UI', Arial, sans-serif; text-anchor: start; fill: #122f41" x="604.8" y="508.850775" transform="rotate(-0 604.8 508.850775)">chọn cùng một vùng chụp SE. MAE nested dao động</text>
+   </g>
+   <g id="text_36">
+    <text style="font-size: 15.84px; font-family: 'Segoe UI', Arial, sans-serif; text-anchor: start; fill: #122f41" x="604.8" y="534.158662" transform="rotate(-0 604.8 534.158662)">từ 2,50 đến 4,14 pp trên cùng ba mẫu.</text>
+   </g>
+   <g id="text_37">
+    <text style="font-size: 15.84px; font-family: 'Segoe UI', Arial, sans-serif; text-anchor: start; fill: #ffffff" x="56.88" y="596.798663" transform="rotate(-0 56.88 596.798663)">Trong nested LOSO ở seed 17, thay C bằng B làm MAE tăng từ 2,86 lên 3,78 pp. Lợi ích vẫn tập trung ở một vùng.</text>
+   </g>
+  </g>
+ </g>
+ <defs>
+  <clipPath id="pfa89fa26ef">
+   <rect x="0" y="0" width="1152" height="648"/>
+  </clipPath>
+ </defs>
+</svg>

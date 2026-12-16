@@ -1,0 +1,376 @@
+<?xml version="1.0" encoding="utf-8" standalone="no"?>
+<!DOCTYPE svg PUBLIC "-//W3C//DTD SVG 1.1//EN"
+  "http://www.w3.org/Graphics/SVG/1.1/DTD/svg11.dtd">
+<svg xmlns:xlink="http://www.w3.org/1999/xlink" width="1152pt" height="648pt" viewBox="0 0 1152 648" xmlns="http://www.w3.org/2000/svg" version="1.1">
+ <metadata>
+  <rdf:RDF xmlns:dc="http://purl.org/dc/elements/1.1/" xmlns:cc="http://creativecommons.org/ns#" xmlns:rdf="http://www.w3.org/1999/02/22-rdf-syntax-ns#">
+   <cc:Work>
+    <dc:type rdf:resource="http://purl.org/dc/dcmitype/StillImage"/>
+    <dc:date>2026-12-16T19:27:27.724747</dc:date>
+    <dc:format>image/svg+xml</dc:format>
+    <dc:creator>
+     <cc:Agent>
+      <dc:title>Matplotlib v3.10.8, https://matplotlib.org/</dc:title>
+     </cc:Agent>
+    </dc:creator>
+   </cc:Work>
+  </rdf:RDF>
+ </metadata>
+ <defs>
+  <style type="text/css">*{stroke-linejoin: round; stroke-linecap: butt}</style>
+ </defs>
+ <g id="figure_1">
+  <g id="patch_1">
+   <path d="M 0 648 
+L 1152 648 
+L 1152 0 
+L 0 0 
+z
+" style="fill: #ffffff"/>
+  </g>
+  <g id="axes_1">
+   <g id="patch_2">
+    <path d="M 41.76 23.04 
+L 46.08 23.04 
+Q 46.08 23.04 46.08 23.04 
+L 46.08 40.32 
+Q 46.08 40.32 46.08 40.32 
+L 41.76 40.32 
+Q 41.76 40.32 41.76 40.32 
+L 41.76 23.04 
+Q 41.76 23.04 41.76 23.04 
+z
+" clip-path="url(#pab878c2c95)" style="fill: #00786d"/>
+   </g>
+   <g id="patch_3">
+    <path d="M 43.92 375.12 
+L 1108.8 375.12 
+Q 1110.96 375.12 1110.96 377.28 
+L 1110.96 402.48 
+Q 1110.96 404.64 1108.8 404.64 
+L 43.92 404.64 
+Q 41.76 404.64 41.76 402.48 
+L 41.76 377.28 
+Q 41.76 375.12 43.92 375.12 
+z
+" clip-path="url(#pab878c2c95)" style="fill: #f0f5f8"/>
+   </g>
+   <g id="patch_4">
+    <path d="M 43.92 468 
+L 1108.8 468 
+Q 1110.96 468 1110.96 470.16 
+L 1110.96 495.36 
+Q 1110.96 497.52 1108.8 497.52 
+L 43.92 497.52 
+Q 41.76 497.52 41.76 495.36 
+L 41.76 470.16 
+Q 41.76 468 43.92 468 
+z
+" clip-path="url(#pab878c2c95)" style="fill: #e3f4ee"/>
+   </g>
+   <g id="patch_5">
+    <path d="M 43.92 498.96 
+L 1108.8 498.96 
+Q 1110.96 498.96 1110.96 501.12 
+L 1110.96 526.32 
+Q 1110.96 528.48 1108.8 528.48 
+L 43.92 528.48 
+Q 41.76 528.48 41.76 526.32 
+L 41.76 501.12 
+Q 41.76 498.96 43.92 498.96 
+z
+" clip-path="url(#pab878c2c95)" style="fill: #f0f5f8"/>
+   </g>
+   <g id="line2d_1">
+    <path d="M 42.48 108.72 
+L 1109.52 108.72 
+" clip-path="url(#pab878c2c95)" style="fill: none; stroke: #cddee1; stroke-width: 1.224; stroke-linecap: round"/>
+   </g>
+   <g id="line2d_2">
+    <path d="M 41.04 156.96 
+L 1111.68 156.96 
+" clip-path="url(#pab878c2c95)" style="fill: none; stroke: #cddee1; stroke-width: 1.08; stroke-linecap: round"/>
+   </g>
+   <g id="line2d_3">
+    <path d="M 41.76 249.84 
+L 1110.24 249.84 
+" clip-path="url(#pab878c2c95)" style="fill: none; stroke: #cddee1; stroke-width: 1.08; stroke-linecap: round"/>
+   </g>
+   <g id="line2d_4">
+    <path d="M 41.76 342.72 
+L 1110.24 342.72 
+" clip-path="url(#pab878c2c95)" style="fill: none; stroke: #cddee1; stroke-width: 1.08; stroke-linecap: round"/>
+   </g>
+   <g id="line2d_5">
+    <path d="M 41.76 404.64 
+L 1110.24 404.64 
+" clip-path="url(#pab878c2c95)" style="fill: none; stroke: #cddee1; stroke-width: 1.08; stroke-linecap: round"/>
+   </g>
+   <g id="line2d_6">
+    <path d="M 41.76 534.24 
+L 1110.24 534.24 
+" clip-path="url(#pab878c2c95)" style="fill: none; stroke: #cddee1; stroke-width: 1.08; stroke-linecap: round"/>
+   </g>
+   <g id="text_1">
+    <text style="font-size: 14.4px; font-family: 'Segoe UI', Arial, sans-serif; text-anchor: start; fill: #00786d" x="56.88" y="34.63425" transform="rotate(-0 56.88 34.63425)">ADAPTIVE SE</text>
+   </g>
+   <g id="text_2">
+    <text style="font-size: 12.96px; font-family: 'Segoe UI', Arial, sans-serif; text-anchor: end; fill: #405d70" x="1108.8" y="34.266825" transform="rotate(-0 1108.8 34.266825)">MicHack3    /    BENCHMARK     04 / 06</text>
+   </g>
+   <g id="text_3">
+    <text style="font-size: 32.4px; font-family: 'Segoe UI', Arial, sans-serif; text-anchor: start; fill: #122f41" x="40.32" y="82.418344" transform="rotate(-0 40.32 82.418344)">Thêm SE ở một vùng làm MAE giảm từ 2,85 xuống 1,90 pp</text>
+   </g>
+   <g id="text_4">
+    <text style="font-size: 15.12px; font-family: 'Segoe UI', Arial, sans-serif; text-anchor: start; fill: #122f41" x="50.4" y="142.781344" transform="rotate(-0 50.4 142.781344)">Phương án</text>
+   </g>
+   <g id="text_5">
+    <text style="font-size: 15.12px; font-family: 'Segoe UI', Arial, sans-serif; text-anchor: end; fill: #122f41" x="576.72" y="142.817963" transform="rotate(-0 576.72 142.817963)">MAE (pp)</text>
+   </g>
+   <g id="text_6">
+    <text style="font-size: 15.12px; font-family: 'Segoe UI', Arial, sans-serif; text-anchor: end; fill: #122f41" x="686.88" y="142.817963" transform="rotate(-0 686.88 142.817963)">IoU</text>
+   </g>
+   <g id="text_7">
+    <text style="font-size: 15.12px; font-family: 'Segoe UI', Arial, sans-serif; text-anchor: end; fill: #122f41" x="847.44" y="142.762444" transform="rotate(-0 847.44 142.762444)">Vùng sai &gt; 5 pp</text>
+   </g>
+   <g id="text_8">
+    <text style="font-size: 15.12px; font-family: 'Segoe UI', Arial, sans-serif; text-anchor: end; fill: #122f41" x="954" y="142.817963" transform="rotate(-0 954 142.817963)">Lượt SE</text>
+   </g>
+   <g id="text_9">
+    <text style="font-size: 15.12px; font-family: 'Segoe UI', Arial, sans-serif; text-anchor: end; fill: #122f41" x="1097.28" y="142.817963" transform="rotate(-0 1097.28 142.817963)">Chi phí</text>
+   </g>
+   <g id="text_10">
+    <text style="font-size: 15.12px; font-family: 'Segoe UI', Arial, sans-serif; text-anchor: start; fill: #122f41" x="50.4" y="176.676862" transform="rotate(-0 50.4 176.676862)">Trung bình tập học</text>
+   </g>
+   <g id="text_11">
+    <text style="font-size: 15.12px; font-family: 'Segoe UI', Arial, sans-serif; text-anchor: end; fill: #122f41" x="576.72" y="176.657962" transform="rotate(-0 576.72 176.657962)">14,26</text>
+   </g>
+   <g id="text_12">
+    <text style="font-size: 15.12px; font-family: 'Segoe UI', Arial, sans-serif; text-anchor: end; fill: #122f41" x="686.88" y="176.657962" transform="rotate(-0 686.88 176.657962)">—</text>
+   </g>
+   <g id="text_13">
+    <text style="font-size: 15.12px; font-family: 'Segoe UI', Arial, sans-serif; text-anchor: end; fill: #122f41" x="847.44" y="176.657962" transform="rotate(-0 847.44 176.657962)">12 / 12</text>
+   </g>
+   <g id="text_14">
+    <text style="font-size: 15.12px; font-family: 'Segoe UI', Arial, sans-serif; text-anchor: end; fill: #122f41" x="954" y="176.657962" transform="rotate(-0 954 176.657962)">0</text>
+   </g>
+   <g id="text_15">
+    <text style="font-size: 15.12px; font-family: 'Segoe UI', Arial, sans-serif; text-anchor: end; fill: #122f41" x="1097.28" y="176.657962" transform="rotate(-0 1097.28 176.657962)">1,00×</text>
+   </g>
+   <g id="text_16">
+    <text style="font-size: 15.12px; font-family: 'Segoe UI', Arial, sans-serif; text-anchor: start; fill: #122f41" x="50.4" y="207.617962" transform="rotate(-0 50.4 207.617962)">Otsu, BSE low</text>
+   </g>
+   <g id="text_17">
+    <text style="font-size: 15.12px; font-family: 'Segoe UI', Arial, sans-serif; text-anchor: end; fill: #122f41" x="576.72" y="207.617962" transform="rotate(-0 576.72 207.617962)">15,67</text>
+   </g>
+   <g id="text_18">
+    <text style="font-size: 15.12px; font-family: 'Segoe UI', Arial, sans-serif; text-anchor: end; fill: #122f41" x="686.88" y="207.617962" transform="rotate(-0 686.88 207.617962)">0,480</text>
+   </g>
+   <g id="text_19">
+    <text style="font-size: 15.12px; font-family: 'Segoe UI', Arial, sans-serif; text-anchor: end; fill: #122f41" x="847.44" y="207.617962" transform="rotate(-0 847.44 207.617962)">9 / 12</text>
+   </g>
+   <g id="text_20">
+    <text style="font-size: 15.12px; font-family: 'Segoe UI', Arial, sans-serif; text-anchor: end; fill: #122f41" x="954" y="207.617962" transform="rotate(-0 954 207.617962)">0</text>
+   </g>
+   <g id="text_21">
+    <text style="font-size: 15.12px; font-family: 'Segoe UI', Arial, sans-serif; text-anchor: end; fill: #122f41" x="1097.28" y="207.617962" transform="rotate(-0 1097.28 207.617962)">1,00×</text>
+   </g>
+   <g id="text_22">
+    <text style="font-size: 15.12px; font-family: 'Segoe UI', Arial, sans-serif; text-anchor: start; fill: #122f41" x="50.4" y="238.90635" transform="rotate(-0 50.4 238.90635)">Otsu, BSE low rồi BSE high</text>
+   </g>
+   <g id="text_23">
+    <text style="font-size: 15.12px; font-family: 'Segoe UI', Arial, sans-serif; text-anchor: end; fill: #122f41" x="576.72" y="238.577963" transform="rotate(-0 576.72 238.577963)">14,41</text>
+   </g>
+   <g id="text_24">
+    <text style="font-size: 15.12px; font-family: 'Segoe UI', Arial, sans-serif; text-anchor: end; fill: #122f41" x="686.88" y="238.577963" transform="rotate(-0 686.88 238.577963)">0,566</text>
+   </g>
+   <g id="text_25">
+    <text style="font-size: 15.12px; font-family: 'Segoe UI', Arial, sans-serif; text-anchor: end; fill: #122f41" x="847.44" y="238.577963" transform="rotate(-0 847.44 238.577963)">8 / 12</text>
+   </g>
+   <g id="text_26">
+    <text style="font-size: 15.12px; font-family: 'Segoe UI', Arial, sans-serif; text-anchor: end; fill: #122f41" x="954" y="238.577963" transform="rotate(-0 954 238.577963)">0</text>
+   </g>
+   <g id="text_27">
+    <text style="font-size: 15.12px; font-family: 'Segoe UI', Arial, sans-serif; text-anchor: end; fill: #122f41" x="1097.28" y="238.577963" transform="rotate(-0 1097.28 238.577963)">26,00×</text>
+   </g>
+   <g id="text_28">
+    <text style="font-size: 15.12px; font-family: 'Segoe UI', Arial, sans-serif; text-anchor: start; fill: #122f41" x="50.4" y="269.556863" transform="rotate(-0 50.4 269.556863)">Luôn dùng A</text>
+   </g>
+   <g id="text_29">
+    <text style="font-size: 15.12px; font-family: 'Segoe UI', Arial, sans-serif; text-anchor: end; fill: #122f41" x="576.72" y="269.537962" transform="rotate(-0 576.72 269.537962)">5,63</text>
+   </g>
+   <g id="text_30">
+    <text style="font-size: 15.12px; font-family: 'Segoe UI', Arial, sans-serif; text-anchor: end; fill: #122f41" x="686.88" y="269.537962" transform="rotate(-0 686.88 269.537962)">0,766</text>
+   </g>
+   <g id="text_31">
+    <text style="font-size: 15.12px; font-family: 'Segoe UI', Arial, sans-serif; text-anchor: end; fill: #122f41" x="847.44" y="269.537962" transform="rotate(-0 847.44 269.537962)">4 / 12</text>
+   </g>
+   <g id="text_32">
+    <text style="font-size: 15.12px; font-family: 'Segoe UI', Arial, sans-serif; text-anchor: end; fill: #122f41" x="954" y="269.537962" transform="rotate(-0 954 269.537962)">0</text>
+   </g>
+   <g id="text_33">
+    <text style="font-size: 15.12px; font-family: 'Segoe UI', Arial, sans-serif; text-anchor: end; fill: #122f41" x="1097.28" y="269.537962" transform="rotate(-0 1097.28 269.537962)">1,00×</text>
+   </g>
+   <g id="text_34">
+    <text style="font-size: 15.12px; font-family: 'Segoe UI', Arial, sans-serif; text-anchor: start; fill: #122f41" x="50.4" y="300.516863" transform="rotate(-0 50.4 300.516863)">Luôn dùng B</text>
+   </g>
+   <g id="text_35">
+    <text style="font-size: 15.12px; font-family: 'Segoe UI', Arial, sans-serif; text-anchor: end; fill: #122f41" x="576.72" y="300.497962" transform="rotate(-0 576.72 300.497962)">7,42</text>
+   </g>
+   <g id="text_36">
+    <text style="font-size: 15.12px; font-family: 'Segoe UI', Arial, sans-serif; text-anchor: end; fill: #122f41" x="686.88" y="300.497962" transform="rotate(-0 686.88 300.497962)">0,718</text>
+   </g>
+   <g id="text_37">
+    <text style="font-size: 15.12px; font-family: 'Segoe UI', Arial, sans-serif; text-anchor: end; fill: #122f41" x="847.44" y="300.497962" transform="rotate(-0 847.44 300.497962)">3 / 12</text>
+   </g>
+   <g id="text_38">
+    <text style="font-size: 15.12px; font-family: 'Segoe UI', Arial, sans-serif; text-anchor: end; fill: #122f41" x="954" y="300.497962" transform="rotate(-0 954 300.497962)">0</text>
+   </g>
+   <g id="text_39">
+    <text style="font-size: 15.12px; font-family: 'Segoe UI', Arial, sans-serif; text-anchor: end; fill: #122f41" x="1097.28" y="300.497962" transform="rotate(-0 1097.28 300.497962)">1,00×</text>
+   </g>
+   <g id="text_40">
+    <text style="font-size: 15.12px; font-family: 'Segoe UI', Arial, sans-serif; text-anchor: start; fill: #122f41" x="50.4" y="331.476862" transform="rotate(-0 50.4 331.476862)">Luôn dùng C</text>
+   </g>
+   <g id="text_41">
+    <text style="font-size: 15.12px; font-family: 'Segoe UI', Arial, sans-serif; text-anchor: end; fill: #122f41" x="576.72" y="331.457962" transform="rotate(-0 576.72 331.457962)">5,38</text>
+   </g>
+   <g id="text_42">
+    <text style="font-size: 15.12px; font-family: 'Segoe UI', Arial, sans-serif; text-anchor: end; fill: #122f41" x="686.88" y="331.457962" transform="rotate(-0 686.88 331.457962)">0,752</text>
+   </g>
+   <g id="text_43">
+    <text style="font-size: 15.12px; font-family: 'Segoe UI', Arial, sans-serif; text-anchor: end; fill: #122f41" x="847.44" y="331.457962" transform="rotate(-0 847.44 331.457962)">4 / 12</text>
+   </g>
+   <g id="text_44">
+    <text style="font-size: 15.12px; font-family: 'Segoe UI', Arial, sans-serif; text-anchor: end; fill: #122f41" x="954" y="331.457962" transform="rotate(-0 954 331.457962)">12</text>
+   </g>
+   <g id="text_45">
+    <text style="font-size: 15.12px; font-family: 'Segoe UI', Arial, sans-serif; text-anchor: end; fill: #122f41" x="1097.28" y="331.457962" transform="rotate(-0 1097.28 331.457962)">2,00×</text>
+   </g>
+   <g id="text_46">
+    <text style="font-size: 15.12px; font-family: 'Segoe UI', Arial, sans-serif; text-anchor: start; fill: #122f41" x="50.4" y="363.041663" transform="rotate(-0 50.4 363.041663)">Không SE, thay C bằng A</text>
+   </g>
+   <g id="text_47">
+    <text style="font-size: 15.12px; font-family: 'Segoe UI', Arial, sans-serif; text-anchor: end; fill: #122f41" x="576.72" y="362.417962" transform="rotate(-0 576.72 362.417962)">3,83</text>
+   </g>
+   <g id="text_48">
+    <text style="font-size: 15.12px; font-family: 'Segoe UI', Arial, sans-serif; text-anchor: end; fill: #122f41" x="686.88" y="362.417962" transform="rotate(-0 686.88 362.417962)">0,779</text>
+   </g>
+   <g id="text_49">
+    <text style="font-size: 15.12px; font-family: 'Segoe UI', Arial, sans-serif; text-anchor: end; fill: #122f41" x="847.44" y="362.417962" transform="rotate(-0 847.44 362.417962)">1 / 12</text>
+   </g>
+   <g id="text_50">
+    <text style="font-size: 15.12px; font-family: 'Segoe UI', Arial, sans-serif; text-anchor: end; fill: #122f41" x="954" y="362.417962" transform="rotate(-0 954 362.417962)">0</text>
+   </g>
+   <g id="text_51">
+    <text style="font-size: 15.12px; font-family: 'Segoe UI', Arial, sans-serif; text-anchor: end; fill: #122f41" x="1097.28" y="362.417962" transform="rotate(-0 1097.28 362.417962)">1,00×</text>
+   </g>
+   <g id="text_52">
+    <text style="font-size: 15.12px; font-family: 'Segoe UI', Arial, sans-serif; text-anchor: start; fill: #122f41" x="50.4" y="394.005206" transform="rotate(-0 50.4 394.005206)">Không SE, thay C bằng B</text>
+   </g>
+   <g id="text_53">
+    <text style="font-size: 15.12px; font-family: 'Segoe UI', Arial, sans-serif; text-anchor: end; fill: #122f41" x="576.72" y="393.377962" transform="rotate(-0 576.72 393.377962)">2,85</text>
+   </g>
+   <g id="text_54">
+    <text style="font-size: 15.12px; font-family: 'Segoe UI', Arial, sans-serif; text-anchor: end; fill: #122f41" x="686.88" y="393.377962" transform="rotate(-0 686.88 393.377962)">0,781</text>
+   </g>
+   <g id="text_55">
+    <text style="font-size: 15.12px; font-family: 'Segoe UI', Arial, sans-serif; text-anchor: end; fill: #122f41" x="847.44" y="393.377962" transform="rotate(-0 847.44 393.377962)">1 / 12</text>
+   </g>
+   <g id="text_56">
+    <text style="font-size: 15.12px; font-family: 'Segoe UI', Arial, sans-serif; text-anchor: end; fill: #122f41" x="954" y="393.377962" transform="rotate(-0 954 393.377962)">0</text>
+   </g>
+   <g id="text_57">
+    <text style="font-size: 15.12px; font-family: 'Segoe UI', Arial, sans-serif; text-anchor: end; fill: #122f41" x="1097.28" y="393.377962" transform="rotate(-0 1097.28 393.377962)">1,00×</text>
+   </g>
+   <g id="text_58">
+    <text style="font-size: 15.12px; font-family: 'Segoe UI', Arial, sans-serif; text-anchor: start; fill: #122f41" x="50.4" y="425.213269" transform="rotate(-0 50.4 425.213269)">Ngẫu nhiên cùng ngân sách từng fold</text>
+   </g>
+   <g id="text_59">
+    <text style="font-size: 15.12px; font-family: 'Segoe UI', Arial, sans-serif; text-anchor: end; fill: #122f41" x="576.72" y="424.337963" transform="rotate(-0 576.72 424.337963)">2,36</text>
+   </g>
+   <g id="text_60">
+    <text style="font-size: 15.12px; font-family: 'Segoe UI', Arial, sans-serif; text-anchor: end; fill: #122f41" x="686.88" y="424.337963" transform="rotate(-0 686.88 424.337963)">0,786</text>
+   </g>
+   <g id="text_61">
+    <text style="font-size: 15.12px; font-family: 'Segoe UI', Arial, sans-serif; text-anchor: end; fill: #122f41" x="847.44" y="424.337963" transform="rotate(-0 847.44 424.337963)">0,5 / 12</text>
+   </g>
+   <g id="text_62">
+    <text style="font-size: 15.12px; font-family: 'Segoe UI', Arial, sans-serif; text-anchor: end; fill: #122f41" x="954" y="424.337963" transform="rotate(-0 954 424.337963)">1</text>
+   </g>
+   <g id="text_63">
+    <text style="font-size: 15.12px; font-family: 'Segoe UI', Arial, sans-serif; text-anchor: end; fill: #122f41" x="1097.28" y="424.337963" transform="rotate(-0 1097.28 424.337963)">1,0625×</text>
+   </g>
+   <g id="text_64">
+    <text style="font-size: 15.12px; font-family: 'Segoe UI', Arial, sans-serif; text-anchor: start; fill: #122f41" x="50.4" y="455.62635" transform="rotate(-0 50.4 455.62635)">Oracle, chọn vùng tốt nhất sau khi biết nhãn</text>
+   </g>
+   <g id="text_65">
+    <text style="font-size: 15.12px; font-family: 'Segoe UI', Arial, sans-serif; text-anchor: end; fill: #122f41" x="576.72" y="455.297963" transform="rotate(-0 576.72 455.297963)">1,90</text>
+   </g>
+   <g id="text_66">
+    <text style="font-size: 15.12px; font-family: 'Segoe UI', Arial, sans-serif; text-anchor: end; fill: #122f41" x="686.88" y="455.297963" transform="rotate(-0 686.88 455.297963)">0,792</text>
+   </g>
+   <g id="text_67">
+    <text style="font-size: 15.12px; font-family: 'Segoe UI', Arial, sans-serif; text-anchor: end; fill: #122f41" x="847.44" y="455.297963" transform="rotate(-0 847.44 455.297963)">0 / 12</text>
+   </g>
+   <g id="text_68">
+    <text style="font-size: 15.12px; font-family: 'Segoe UI', Arial, sans-serif; text-anchor: end; fill: #122f41" x="954" y="455.297963" transform="rotate(-0 954 455.297963)">1</text>
+   </g>
+   <g id="text_69">
+    <text style="font-size: 15.12px; font-family: 'Segoe UI', Arial, sans-serif; text-anchor: end; fill: #122f41" x="1097.28" y="455.297963" transform="rotate(-0 1097.28 455.297963)">1,0625×</text>
+   </g>
+   <g id="text_70">
+    <text style="font-size: 15.12px; font-family: 'Segoe UI', Arial, sans-serif; text-anchor: start; fill: #00786d" x="50.4" y="486.589894" transform="rotate(-0 50.4 486.589894)">Adaptive SE, cố định 10/5 và rút gọn đặc trưng</text>
+   </g>
+   <g id="text_71">
+    <text style="font-size: 15.12px; font-family: 'Segoe UI', Arial, sans-serif; text-anchor: end; fill: #00786d" x="576.72" y="486.257962" transform="rotate(-0 576.72 486.257962)">1,90</text>
+   </g>
+   <g id="text_72">
+    <text style="font-size: 15.12px; font-family: 'Segoe UI', Arial, sans-serif; text-anchor: end; fill: #00786d" x="686.88" y="486.257962" transform="rotate(-0 686.88 486.257962)">0,792</text>
+   </g>
+   <g id="text_73">
+    <text style="font-size: 15.12px; font-family: 'Segoe UI', Arial, sans-serif; text-anchor: end; fill: #00786d" x="847.44" y="486.257962" transform="rotate(-0 847.44 486.257962)">0 / 12</text>
+   </g>
+   <g id="text_74">
+    <text style="font-size: 15.12px; font-family: 'Segoe UI', Arial, sans-serif; text-anchor: end; fill: #00786d" x="954" y="486.257962" transform="rotate(-0 954 486.257962)">1</text>
+   </g>
+   <g id="text_75">
+    <text style="font-size: 15.12px; font-family: 'Segoe UI', Arial, sans-serif; text-anchor: end; fill: #00786d" x="1097.28" y="486.257962" transform="rotate(-0 1097.28 486.257962)">1,0625×</text>
+   </g>
+   <g id="text_76">
+    <text style="font-size: 15.12px; font-family: 'Segoe UI', Arial, sans-serif; text-anchor: start; fill: #122f41" x="50.4" y="517.398694" transform="rotate(-0 50.4 517.398694)">Nested LOSO, chọn cả đặc trưng và ngưỡng</text>
+   </g>
+   <g id="text_77">
+    <text style="font-size: 15.12px; font-family: 'Segoe UI', Arial, sans-serif; text-anchor: end; fill: #122f41" x="576.72" y="517.217962" transform="rotate(-0 576.72 517.217962)">2,86</text>
+   </g>
+   <g id="text_78">
+    <text style="font-size: 15.12px; font-family: 'Segoe UI', Arial, sans-serif; text-anchor: end; fill: #122f41" x="686.88" y="517.217962" transform="rotate(-0 686.88 517.217962)">0,789</text>
+   </g>
+   <g id="text_79">
+    <text style="font-size: 15.12px; font-family: 'Segoe UI', Arial, sans-serif; text-anchor: end; fill: #122f41" x="847.44" y="517.217962" transform="rotate(-0 847.44 517.217962)">1 / 12</text>
+   </g>
+   <g id="text_80">
+    <text style="font-size: 15.12px; font-family: 'Segoe UI', Arial, sans-serif; text-anchor: end; fill: #122f41" x="954" y="517.217962" transform="rotate(-0 954 517.217962)">1</text>
+   </g>
+   <g id="text_81">
+    <text style="font-size: 15.12px; font-family: 'Segoe UI', Arial, sans-serif; text-anchor: end; fill: #122f41" x="1097.28" y="517.217962" transform="rotate(-0 1097.28 517.217962)">1,0625×</text>
+   </g>
+   <g id="text_82">
+    <text style="font-size: 12.96px; font-family: 'Segoe UI', Arial, sans-serif; text-anchor: start; fill: #405d70" x="43.2" y="561.5883" transform="rotate(-0 43.2 561.5883)">Mọi phương án trả kết quả cho 12/12 vùng. Mốc 1× là chi phí BSE low cho cả 12 vùng, tính theo số pixel và thời gian lưu.</text>
+   </g>
+   <g id="text_83">
+    <text style="font-size: 12.96px; font-family: 'Segoe UI', Arial, sans-serif; text-anchor: start; fill: #405d70" x="43.2" y="583.9083" transform="rotate(-0 43.2 583.9083)">Giữ nguyên ngân sách từng fold chỉ cho phép hai lựa chọn SE. MAE là 1,90 và 2,82 pp. Chọn đều cho kỳ vọng 2,36 pp và 0,5 vùng sai quá 5 pp.</text>
+   </g>
+   <g id="text_84">
+    <text style="font-size: 12.96px; font-family: 'Segoe UI', Arial, sans-serif; text-anchor: start; fill: #405d70" x="43.2" y="606.2283" transform="rotate(-0 43.2 606.2283)">Cả hai cách đều dùng B thay C nếu không chụp SE. Oracle biết nhãn trước khi chọn vùng nên chỉ cho biết giới hạn tốt nhất trong hai lựa chọn.</text>
+   </g>
+   <g id="text_85">
+    <text style="font-size: 12.24px; font-family: 'Segoe UI', Arial, sans-serif; text-anchor: start; fill: #405d70" x="41.76" y="626.90895" transform="rotate(-0 41.76 626.90895)">Tái lập các mốc của MicHack3 Reliable SEM theo tài liệu baseline-results.md trên 12 vùng, seed 17. Các chênh lệch dùng số liệu gốc trước khi làm tròn.</text>
+   </g>
+  </g>
+ </g>
+ <defs>
+  <clipPath id="pab878c2c95">
+   <rect x="0" y="0" width="1152" height="648"/>
+  </clipPath>
+ </defs>
+</svg>
